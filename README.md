@@ -190,7 +190,7 @@ Both suites check the same [`spec/test-vectors.json`](spec/test-vectors.json) by
 - [x] Android host with built-in `PING`, no background service
 - [x] Linux sender (BlueZ, keyring-stored keys)
 - [ ] Android sender app (Quick Settings tile)
-- [ ] ESP32 sender example
+- [ ] ESP32 sender example(please contact me if you have one)
 - [ ] Example actions: ring phone, notification, approve/deny
 - [ ] Measured idle battery cost
 - [ ] In-app key setup (no adb needed)

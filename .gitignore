@@ -1,0 +1,9 @@
+build/
+build-tmp/
+.gradle/
+__pycache__/
+android/local.properties
+# private / machine-specific, kept out of git
+AGENTS.md
+progress.md
+android/env.sh
